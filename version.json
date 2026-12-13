@@ -1,0 +1,11 @@
+{
+  "latest": {
+    "tag": "v1.4.23",
+    "sizeMB": "67.8",
+    "sha": "d87d045ddf23530afc1c8a8d460e53eec0e092b64fe30537a3d44856e20908f0",
+    "title": "修掉「前往官网」点不动",
+    "desc": "前端资源加版本号不再吃旧缓存，缓存策略改为 no-cache；后端改用系统默认浏览器打开官网。",
+    "date": "2026.12.13",
+    "url": "https://github.com/happy1142454/FrameKeep/releases/download/v1.4.23/FrameKeep_Setup_v1.4.23.exe"
+  }
+}

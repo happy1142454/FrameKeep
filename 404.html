@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>404 · 页面跑丢了 | 拾帧 FrameKeep</title>
+<meta name="robots" content="noindex">
+<style>
+  :root{
+    --bg:#0d0e11; --card:#15171d; --fg:#e9e7e2; --muted:#8f918f;
+    --accent:#f5a524; --line:rgba(255,255,255,.10);
+  }
+  @media (prefers-color-scheme: light){
+    :root{ --bg:#f4f1ea; --card:#fffdf8; --fg:#22242a; --muted:#6c6a63;
+           --accent:#b96f06; --line:rgba(0,0,0,.08); }
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    display:flex; align-items:center; justify-content:center; padding:32px 20px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{width:100%; max-width:640px; text-align:center}
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:22px;
+    padding:28px 26px 30px; box-shadow:0 20px 60px rgba(0,0,0,.18);
+  }
+  .badge{
+    display:inline-flex; align-items:center; gap:8px;
+    font-size:12px; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--muted); border:1px solid var(--line); border-radius:999px; padding:6px 14px;
+  }
+  .badge b{color:var(--accent); font-weight:600; letter-spacing:.06em}
+  .cat{
+    display:block; width:100%; height:auto; aspect-ratio:1 / 1;
+    max-width:430px; margin:18px auto 6px;
+    border-radius:16px; background:#fff; object-fit:contain;
+  }
+  h1{font-size:clamp(22px,4.4vw,30px); margin:10px 0 8px; letter-spacing:.01em}
+  p{margin:0 0 6px; color:var(--muted); font-size:14.5px; line-height:1.75}
+  .actions{margin-top:22px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap}
+  .btn{
+    display:inline-block; padding:12px 22px; border-radius:12px; font-size:14px;
+    text-decoration:none; border:1px solid var(--line); color:var(--fg);
+    transition:transform .18s ease, border-color .18s ease, background .18s ease;
+  }
+  .btn:hover{transform:translateY(-1px); border-color:var(--accent)}
+  .btn.primary{background:var(--accent); border-color:var(--accent); color:#1a1207; font-weight:600}
+  .btn.primary:hover{filter:brightness(1.06)}
+  .foot{margin-top:22px; font-size:12.5px; color:var(--muted)}
+  .foot a{color:var(--muted); text-decoration:none; border-bottom:1px dashed var(--line)}
+  .foot a:hover{color:var(--accent); border-color:var(--accent)}
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="card">
+      <span class="badge"><b>404</b> 页面跑丢了</span>
+      <img class="cat" src="/assets/404-cat.png" alt="网络问题，我躺平了喵～" width="430" height="430">
+      <h1>网络问题，我躺平了喵～</h1>
+      <p>你要找的这个页面不存在，可能是链接过期、拼错，或者它本来就没被生出来。</p>
+      <p>点下面回首页，或者直接去下载最新版。</p>
+      <div class="actions">
+        <a class="btn primary" href="/">回首页</a>
+        <a class="btn" href="/#download">直接下载</a>
+      </div>
+      <div class="foot">
+        备用站点：<a href="https://framekeep-backup.surge.sh">framekeep-backup.surge.sh</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
