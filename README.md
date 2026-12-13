@@ -2,9 +2,11 @@
 
 把喜欢的视频留在本地，把网页小说存成 TXT。
 
+官网：**[framekeep.pages.dev](https://framekeep.pages.dev)** —— 功能介绍、更新日志、常见问题都在这里。
+
 ## 下载安装
 
-到 [Releases](https://github.com/happy1142454/FrameKeep/releases/latest) 下载 `FrameKeep_Setup.exe`，
+到[官网](https://framekeep.pages.dev)点「下载安装包」，或直接从 [Releases](https://github.com/happy1142454/FrameKeep/releases/latest) 下载 `FrameKeep_Setup.exe`，
 双击安装，会自动创建桌面快捷方式。安装位置：`%LOCALAPPDATA%\FrameKeep`，不需要管理员权限。
 
 ## 功能
