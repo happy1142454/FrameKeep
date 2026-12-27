@@ -1,7 +1,13 @@
 {
   "ok": true,
-  "max_id": 4,
+  "max_id": 5,
   "notices": [
+    {
+      "id": 5,
+      "title": "91",
+      "date": "2026.12.27",
+      "content": "67676767xjxnf"
+    },
     {
       "id": 2,
       "title": "小说高级下载器已上线",
